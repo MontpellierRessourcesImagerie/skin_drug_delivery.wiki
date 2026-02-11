@@ -1,13 +1,22 @@
-# Installation
+The tools allow to measure the penetration depth of a fluorescently stained molecule into the skin.
 
-You need to have [morpholibj](https://imagej.net/plugins/morpholibj#installation) installed.
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/2277097a-3270-4a82-b281-a1696971b646" />
+<img height="256" alt="image" src="https://github.com/user-attachments/assets/357e79bd-934e-4ed0-9727-3bf7e0db9f3a" />
+
+
+
+# Getting Started
+
+You must have [morpholibj](https://imagej.net/plugins/morpholibj#installation) installed.
 
 Save the file [skin_drug_delivery.ijm](https://raw.githubusercontent.com/MontpellierRessourcesImagerie/skin_drug_delivery/refs/heads/main/skin_drug_delivery.ijm) into the folder ``macros/toolsets`` of your FIJI-installation. Select the toolset ``skin_drug_delivery`` from the ``>>``-button. 
 
-<img width="260" height="34" alt="image" src="https://github.com/user-attachments/assets/fcf0ec85-9115-4fc9-99cb-97357449fdc9" />
+<img width="294" height="33" alt="image" src="https://github.com/user-attachments/assets/1ab283bf-d805-4f5d-b7ad-9d6681beda9b" />
 
 Press the ``Install or Update Tool``-button (a cloud with a downwards arrow). The first time you do this, the updater/installer will be downloaded. When the download is finished, restart FIJI and press the ``Install or Update Tool``-button again. A dialog showing the available versions on github will be displayed.
 
 <img width="228" height="189" alt="image" src="https://github.com/user-attachments/assets/099794de-2df0-4fd0-b426-17eda8687cbd" />
 
 Press ok and after the installation finished, restart FIJI.
+
+ - the first button opens this help page
