@@ -68,9 +68,50 @@ Press ok and after the installation finished, restart FIJI.
      delta
  </dt>
  <dd>
-    For each depth the signal is measured in a band of the width delta, i.e. the measurements are averaged over a larger area for larger deltas. Note that the band starts at the current depth, so a delta bigger than one will shift the plots to the right. 
+    For each depth the signal is measured in a band of the width delta, i.e. the measurements are averaged over a larger area for larger deltas.
  </dd>
+<dt>
+     median radius skin
+ </dt>
+ <dd>
+    For the segmentation of the whole skin, a find edges filter is applied and smoothed with a median filter with the given radius.
+ </dd>
+<dt>
+     sigma epidermis
+ </dt>
+ <dd>
+    The epidermis is segmented by applying a Gaussian Blur Filter with the given sigma to the nuclei channel and applying an auto-threshold to the result. 
+ </dd>
+<dt>
+     threshold
+ </dt>
+ <dd>
+    The threshold value for which the signal in a skin layer is still considered positive. This is used to calculate the penetration depth. Note that the measured values are from the background corrected signal channel.
+ </dd>
+<dt>
+     function
+ </dt>
+ <dd>
+    To avoid the noise to determine the penetration depth, the given function is fitted to the mean intensity per depth plot, before the penetration depth is determined.
+ </dd>
+<dt>
+     normalize
+ </dt>
+ <dd>
+    If selected the images are normalized by subtracting the mean and dividing the standard deviation.
+ </dd>
+<dt>
+     fill holes epidermis
+ </dt>
+ <dd>
+    If selected a fill holes operation will be applied when segmenting the epidermis. Note that this only serves to correctly segment the epidermis. It is independent from the ``remove holes`` option, that determines if holes will be removed from the segmentation results.
+<dt>
+     remove holes
+ </dt>
+ <dd>
+    If selected the holes in the skin will be segmented using a labkit classifier and removed from the segmentation results of the skin layers.
 
+ </dd>
 </dl> 
 
 
