@@ -19,4 +19,22 @@ Press the ``Install or Update Tool``-button (a cloud with a downwards arrow). Th
 
 Press ok and after the installation finished, restart FIJI.
 
+# Overview
+
+<img width="294" height="33" alt="image" src="https://github.com/user-attachments/assets/1ab283bf-d805-4f5d-b7ad-9d6681beda9b" />
+
  - the first button opens this help page
+ - the `i`-button runs the analysis on the current image
+ - the `b`-button runs the batch analysis on all images in a folder and its direct subfolders
+ - the `c`-button allows to manually correct the the segmentation result of an analysis
+ - the `u`-button updates the corrected segmentation of a layer
+ - the `o`-button allows to reopen the original input image after a manual correction
+ - the `r`-button re-measures and corrects the measurement tables after a manual correction
+ - the downwards arrow menu button allows to download a small dataset and to open the images from the dataset
+ - a right click on a button opens the options-dialog of the tool, if the tool has options
+
+# Options
+
+## Analyze Image Tool 
+
+
