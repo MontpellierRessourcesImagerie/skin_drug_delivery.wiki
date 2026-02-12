@@ -146,3 +146,51 @@ Press ok and after the installation finished, restart FIJI.
 </dd>
 
 </dl>
+
+## Correct Layers Tool 
+
+<img width="189" height="157" alt="image" src="https://github.com/user-attachments/assets/1fedf0ae-6269-4858-8841-0f02935bebbc" />
+
+<dl>
+   
+<dt>
+ brush width
+</dt>
+<dd>
+    The initial width of the brush, that you can use to correct the segmentation results.
+</dd>
+
+</dl>
+
+## Open Original Image
+
+<img width="257" height="159" alt="image" src="https://github.com/user-attachments/assets/eb89e625-c3ab-476b-98d1-7c264a085062" />
+
+ <dl>
+ <dt>image file extension
+ </dt>
+ <dd>The file extension of the original image on which the analysis has been run.
+</dd>
+ </dl>
+
+## Download Dataset
+
+<img width="518" height="188" alt="image" src="https://github.com/user-attachments/assets/8c09d3d5-f542-464e-a9df-de0ad28debc5" />
+
+<dl>
+<dt>
+      url
+</dt>
+<dd>
+      The url from which the example dataset will be downloaded.
+</dd>
+</dl>
+
+<dt>
+      data folder
+</dt>
+<dd>
+      The local folder into which the example dataset will be saved and from which the images will be read afterwards.
+</dd>
+</dl>
+
