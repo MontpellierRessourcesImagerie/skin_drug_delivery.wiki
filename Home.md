@@ -115,3 +115,34 @@ Press ok and after the installation finished, restart FIJI.
 </dl> 
 
 
+## Batch Analyze Images Tool 
+
+<img width="257" height="218" alt="image" src="https://github.com/user-attachments/assets/ee628bf2-6e6b-4fc3-92c8-6b323e44112e" />
+
+<dl>
+   
+<dt>
+ image file extension
+</dt>
+<dd>
+    The file extension of the images that will be processed (for example ``czi``).
+</dd>
+
+<dl>
+   
+<dt>
+ plot scale
+</dt>
+<dd>
+    The plot image the batch processing will save, will be scaled up by the given factor.
+</dd>
+<dl>
+   
+<dt>
+ stroke width
+</dt>
+<dd>
+    The stroke width that will be used for the segmented skin layers in the rgb control image. A bigger stroke width might allow to directly see the results in the icon view of your file explorer.
+</dd>
+
+</dl>
