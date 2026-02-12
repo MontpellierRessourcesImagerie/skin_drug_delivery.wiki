@@ -33,6 +33,26 @@ Press ok and after the installation finished, restart FIJI.
  - the downwards arrow menu button allows to download a small dataset and to open the images from the dataset
  - a right click on a button opens the options-dialog of the tool, if the tool has options
 
+# Usage
+
+## Step 1: Run the tool manually
+
+The input images are supposed to be z-stacks with 3 channels: nuclei, signal of interest, brightfield. The order of the channels can be adapted in the [options](https://github.com/MontpellierRessourcesImagerie/skin_drug_delivery/wiki#analyze-image-tool.
+
+Run the analysis manually on some images to verify that you get the expected results. If necessary, adapt the [options](https://github.com/MontpellierRessourcesImagerie/skin_drug_delivery/wiki#analyze-image-tool). Open an image and press the ``i``-button. Right-click on the ``i``-button to change the options. Check the ``remove holes``-option to remove holes in the skin from the analysis. The holes are segmented using a labkit-classifier. 
+
+### Tip
+
+The classifier is installed in the folder ``plugins/skin_drug_delivery`` of your FIJI installation. You can replace the classifier by another. The classifier must predict 2 classes 0 (tissue) and 1 (holes). The input is supposed to be a 2D brightfield, 32-bit image of the skin, which has been normalized by subtracting the mean and dividing by the standard deviation.
+
+## Step 1: Apply the batch-analysis to your images
+
+Run the batch-analysis by pressing the ``b``-button. Select the path to the root folder in the file dialog. Your images should be organized in one subfolder per condition.
+
+<img width="160" height="141" alt="image" src="https://github.com/user-attachments/assets/f3067d63-2d8c-4403-be55-01473a35c3a4" />
+
+You might need to change the image file extension in the [options](https://github.com/MontpellierRessourcesImagerie/skin_drug_delivery/wiki#batch-analyze-images-tool).
+
 # Options
 
 ## Analyze Image Tool 
