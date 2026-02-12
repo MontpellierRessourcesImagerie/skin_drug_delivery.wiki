@@ -37,7 +37,7 @@ Press ok and after the installation finished, restart FIJI.
 
 ## Step 1: Run the tool manually
 
-The input images are supposed to be z-stacks with 3 channels: nuclei, signal of interest, brightfield. The order of the channels can be adapted in the [options](https://github.com/MontpellierRessourcesImagerie/skin_drug_delivery/wiki#analyze-image-tool.
+The input images are supposed to be z-stacks with 3 channels: nuclei, signal of interest, brightfield. The order of the channels can be adapted in the [options](https://github.com/MontpellierRessourcesImagerie/skin_drug_delivery/wiki#analyze-image-tool).
 
 Run the analysis manually on some images to verify that you get the expected results. If necessary, adapt the [options](https://github.com/MontpellierRessourcesImagerie/skin_drug_delivery/wiki#analyze-image-tool). Open an image and press the ``i``-button. Right-click on the ``i``-button to change the options. Check the ``remove holes``-option to remove holes in the skin from the analysis. The holes are segmented using a labkit-classifier. 
 
@@ -52,6 +52,24 @@ Run the batch-analysis by pressing the ``b``-button. Select the path to the root
 <img width="160" height="141" alt="image" src="https://github.com/user-attachments/assets/f3067d63-2d8c-4403-be55-01473a35c3a4" />
 
 You might need to change the image file extension in the [options](https://github.com/MontpellierRessourcesImagerie/skin_drug_delivery/wiki#batch-analyze-images-tool).
+
+## Step 3: Check the results of the batch analysis
+
+The batch processing will write one spreadsheet file ``results.xls`` with the global measurements of the skin layers into the folder of each condition. It will also write one spreadsheet file per skin layer, which contains the mean-intensity of the signal per depth. 
+
+To allow you to control what has been measured, a subfolder images is created in the folder for each condition. It contains 3 images for each input image. 
+
+<img width="373" height="292" alt="image" src="https://github.com/user-attachments/assets/b69ddaa3-db81-4d0b-acff-925c2597573d" />
+
+ - The rgb-image (.png), allows to preview the results without having to open the images. 
+ - The tif-image allows to check the result in more detail, when opened in FIJI. It is also the basis for correcting the segmentation manually. 
+ - The plot-image, displays the mean-intensity per depth for the 3 skin-layers.
+
+### Caveat: The combined plot is not exact
+
+The plot combining the mean-intensity per depth of the 3 skin layers is not exact with respect to the depth, however it allows to quickly understand the penetration as a whole and can also hint to eventual segmentation problems. The problem is that since the fronts of the different skin layers are not parallel to each other, the depths into the skin is not exactly correct for the epidermis and dermis. 
+
+You can easily create individual plots from the tables or spreadsheets of the mean-intensity per depth measurements, using either FIJI or your favourite spreadsheet software.
 
 # Options
 
