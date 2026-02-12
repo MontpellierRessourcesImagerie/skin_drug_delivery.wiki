@@ -103,10 +103,21 @@ Press the ``r``-button on the toolset to re-analyze the zones based on your prev
  <dt>Area</dt>
     <dd>The area occupied by the layer of the skin. The unit is the same as the unit for the pixel size in the original image (for example µm).  
     </dd>
-
     <dt>Mean</dt>
     <dd>The mean intensity of the signal channel in the layer of the skin. The mean intensity is measured after a background correction is applied. The background correction subtracts the mean background intensity from the image.
     </dd>
+    <dt>Depth></dt>
+    <dd> The penetration depth into the skin-layer. This is measured as the depth up to which the mean intensity remains above the threshold-value. To diminish the influence of noise and other variations, a function is fit to the graph of the mean intensity per depth, before the depth is determined.
+    </dd>
+    <dt>%Depth></dt>
+    <dd>The penetration depth expressed as a percentage of  the maximal possible penetration, i.e. the (maximum) thickness of the layer.
+    </dd>
+    <dt>Max. Depth</dt>
+    <dd>The maximal possible penetration depth of the layer (its thickness).
+   </dd>
+    <dt>Threshold</dt>
+    <dd>The threshold value of the mean intensity, that has been used to determine the penetration depth.
+   </dd>
 </dl>
 
  
