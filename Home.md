@@ -71,6 +71,28 @@ The plot combining the mean-intensity per depth of the 3 skin layers is not exac
 
 You can easily create individual plots from the tables or spreadsheets of the mean-intensity per depth measurements, using either FIJI or your favourite spreadsheet software.
 
+## Step 4: Manual Corrections
+
+If the segmentation is not correct, you can correct it manually. Open the tif-file from the ``images``-subfolder and press the ``c``-button. This will export the ROIs of the 3 skin-layers into the ROI-manager and automatically activate the selection brush tool.
+
+<img width="785" height="595" alt="image" src="https://github.com/user-attachments/assets/73588f73-1a69-490c-b6ee-7bf6745cffb7" />
+
+Select the layer you want to correct in the ROI-manager and use the (already selected) brush-tool to correct the ROI. Pushing the border from the inside with the brush tool, will make the roi smaller, pushing it from the outside will make it bigger. Note that if you are correcting the border between two skin layers, you must always correct the layer for which you need to add to the ROI. Pressing the ``u``-button will then automatically modify the ROIs of both layers. After each correction of a ROI, you need to push the ``u``-button from the toolset, do not use the ``update``-button of the ROI-manager.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/30382224-a5af-4657-b0f7-4a64560758b8" />
+
+### Tip: Adding holes
+
+You can also correct holes. If you need start a new hole, use the brush tool, while holding down the ``alt``-key.
+
+### Tip: Changing the brush size
+
+If you need to work finer details, you can adjust the brush size by double-clicking on the brush tool-button in the toolbar (the second from the left in the standard tools).
+
+## Step 5 - Re-measuring
+
+Press the ``r``-button on the toolset to re-analyze the zones based on your previous corrections. The measurements of the image in the ``results.xls`` file, the 3 spreadsheet files for the mean-intensity by depth, the control images and the plot will be re-written with the new measurements based on the corrected skin layers.
+
 # Options
 
 ## Analyze Image Tool 
