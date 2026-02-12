@@ -93,6 +93,24 @@ If you need to work finer details, you can adjust the brush size by double-click
 
 Press the ``r``-button on the toolset to re-analyze the zones based on your previous corrections. The measurements of the image in the ``results.xls`` file, the 3 spreadsheet files for the mean-intensity by depth, the control images and the plot will be re-written with the new measurements based on the corrected skin layers.
 
+# Results
+
+## Summary Measurements per Layer
+
+<img width="1391" height="338" alt="image" src="https://github.com/user-attachments/assets/5a72a415-f518-40b7-9d27-012d3745224e" />
+
+<dl>
+ <dt>Area</dt>
+    <dd>The area occupied by the layer of the skin. The unit is the same as the unit for the pixel size in the original image (for example µm).  
+    </dd>
+
+    <dt>Mean</dt>
+    <dd>The mean intensity of the signal channel in the layer of the skin. The mean intensity is measured after a background correction is applied. The background correction subtracts the mean background intensity from the image.
+    </dd>
+</dl>
+
+ 
+
 # Options
 
 ## Analyze Image Tool 
