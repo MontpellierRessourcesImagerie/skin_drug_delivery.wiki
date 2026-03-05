@@ -285,8 +285,25 @@ Press the ``r``-button on the toolset to re-analyze the zones based on your prev
 
 # Methods
 
+The 3 skin layers stratum corneum, epidermis and dermis are segmented on the brightfield image. To segment the 3 skin layers, the whole skin is segmented based on the fact that the background area is smoother than the skin on the brightfield image. The epidermis is segmented based on the higher density of the nuclei in this layer in the DAPI-channel. The stratum Corneum and the dermis are segmented as the 2 largest zones of the skin that are not the epidermis and the dermis is assumed to be higher in the image than the stratum corneum. Holes in the tissue are segmented on their own and removed from the segmentation of the corneum and epidermis segmentations. The mean background intensity is subtracted from the signal channel. For each skin layer the mean intensity in the signal channel is then measured per penetration depth. The penetration depth into a layer is determined by fitting a function to the mean intensity per depth measurements and finding the depth value for which the function yields a value below a threshold value. Finally the mean intensity and its standard deviation are measured for each skin layer.
+
 ## Preprocessing
+
+A maximum intensity projection is applied to the image stack. As input for the segmentation steps a z-score normalization of the intensity values is applied to the DAPI and the brightfield channel. 
+
+<img width="341" height="341" alt="image" src="https://github.com/user-attachments/assets/ddef3a00-f8c9-4dd8-be04-861c9451571b" />
+
+<img width="341" height="341" alt="image" src="https://github.com/user-attachments/assets/013285e6-fff8-45b9-aa76-4089ece2ada6" />
+
+
 ## Segmentation of the Skin
+
+A Sobel filter is applied to the preprocessed brightfield image. A median filter with a large radius is applied to the result and the image is binarized using the minimum auto-threshold [1]
+
+<img width="1023" height="341" alt="image" src="https://github.com/user-attachments/assets/c4325041-c235-4262-8593-f856c07b889a" />
+
+A post-processing is applied to the resulting mask. A fill holes operation is applied to the mask and to the background. The connected components are calculated on the mask and on the background and only the largest for the mask and the largest for the background are kept. This removes the small objects and holes that are in contact with the borders of the image and could not be removed by the fill holes operations.
+
 ## Segmentation of the Epidermis
 ## Segmentation of the Stratum Corneum and the Dermis
 ## Segmenting the Holes and Removing them from the Stratum Corneum and the Epidermis
@@ -295,3 +312,5 @@ Press the ``r``-button on the toolset to re-analyze the zones based on your prev
 ## Measuring the Signal per skin layer
 
 # Literature
+
+[1] Prewitt, J.M.S., Mendelsohn, M.L., 1966. THE ANALYSIS OF CELL IMAGES*. Annals of the New York Academy of Sciences 128, 1035–1053. https://doi.org/10.1111/j.1749-6632.1965.tb11715.x
