@@ -283,3 +283,15 @@ Press the ``r``-button on the toolset to re-analyze the zones based on your prev
 </dd>
 </dl>
 
+# Methods
+
+## Preprocessing
+## Segmentation of the Skin
+## Segmentation of the Epidermis
+## Segmentation of the Stratum Corneum and the Dermis
+## Segmenting the Holes and Removing them from the Stratum Corneum and the Epidermis
+## Background Subtraction
+## Measuring the Signal per Depth
+## Measuring the Signal per skin layer
+
+# Literature
