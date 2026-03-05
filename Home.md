@@ -305,6 +305,11 @@ A Sobel filter is applied to the preprocessed brightfield image. A median filter
 A post-processing is applied to the resulting mask. A fill holes operation is applied to the mask and to the background. The connected components are calculated on the mask and on the background and only the largest for the mask and the largest for the background are kept. This removes the small objects and holes that are in contact with the borders of the image and could not be removed by the fill holes operations.
 
 ## Segmentation of the Epidermis
+
+A gaussian blur filter with a large sigma is applied to the pre-processed DAPI-image. The resulting image is binarized using an iso-data auto-threshold [2]. A post-processing is applied to the resulting mask. A fill holes operation is run, the connected components are calculated on the result and only the largest component is kept.
+
+<img width="1023" height="341" alt="image" src="https://github.com/user-attachments/assets/6e065bab-16ed-4cd7-bc73-5cffe5175b39" />
+
 ## Segmentation of the Stratum Corneum and the Dermis
 ## Segmenting the Holes and Removing them from the Stratum Corneum and the Epidermis
 ## Background Subtraction
@@ -314,3 +319,5 @@ A post-processing is applied to the resulting mask. A fill holes operation is ap
 # Literature
 
 [1] Prewitt, J.M.S., Mendelsohn, M.L., 1966. THE ANALYSIS OF CELL IMAGES*. Annals of the New York Academy of Sciences 128, 1035–1053. https://doi.org/10.1111/j.1749-6632.1965.tb11715.x
+
+[2] Picture Thresholding Using an Iterative Selection Method, 1978. . IEEE Trans. Syst., Man, Cybern. 8, 630–632. https://doi.org/10.1109/TSMC.1978.4310039
