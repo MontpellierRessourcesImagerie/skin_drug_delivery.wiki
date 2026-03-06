@@ -311,6 +311,11 @@ A gaussian blur filter with a large sigma is applied to the pre-processed DAPI-i
 <img width="1023" height="341" alt="image" src="https://github.com/user-attachments/assets/6e065bab-16ed-4cd7-bc73-5cffe5175b39" />
 
 ## Segmentation of the Stratum Corneum and the Dermis
+
+The dermis and the stratum corneum are calculated from the masks of the skin and the epidermis as the parts of the mask of the skin that are not part of the mask of the epidermis. This is achieved by an exclusive or (xor) between the two masks. The two largest connected components of the result of the xor operation are kept. The connected zone with the centroid closer to the top of the image is considered to be the dermis and the one with the centroid closer to the bottom the stratum corneum.
+
+
+
 ## Segmenting the Holes and Removing them from the Stratum Corneum and the Epidermis
 ## Background Subtraction
 ## Measuring the Signal per Depth
