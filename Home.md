@@ -314,9 +314,16 @@ A gaussian blur filter with a large sigma is applied to the pre-processed DAPI-i
 
 The dermis and the stratum corneum are calculated from the masks of the skin and the epidermis as the parts of the mask of the skin that are not part of the mask of the epidermis. This is achieved by an exclusive or (xor) between the two masks. The two largest connected components of the result of the xor operation are kept. The connected zone with the centroid closer to the top of the image is considered to be the dermis and the one with the centroid closer to the bottom the stratum corneum.
 
-
+<img width="768" height="256" alt="image" src="https://github.com/user-attachments/assets/fcc20d08-4247-4408-a47a-75c693269cdd" />
 
 ## Segmenting the Holes and Removing them from the Stratum Corneum and the Epidermis
+
+To segment the holes a labkit [3] classifier has been trained. 10% of the dataset (23 images) have been randomly selected as training images. A maximum intensity projection has been applied to the original images and the images have been z-score normalized. A stack of the training images has been assembled. The stack has been opened in labkit and annotations for the classes ``foreground`` and ``background`` have been made. In this case the foreground consists of the holes and the empty region in the image and the background of the region containing tissue. The scales and features used for the training are: 1.0, 2.0, 4.0 and 8.0 and image, gaussian blur, difference of Gaussian, Gaussian gradient magnitude, Laplacian of Gaussian and Hessian Eigenvalues.
+
+The trained classifier is applied to z-score normalized maximum intensity projections of the original images. A mask of the tissue region is created from the resulting labels and the holes are removed from the epidermis and stratum corneum masks using an AND-operation between each of these masks and the tissue region mask.
+
+
+
 ## Background Subtraction
 ## Measuring the Signal per Depth
 ## Measuring the Signal per skin layer
@@ -326,3 +333,5 @@ The dermis and the stratum corneum are calculated from the masks of the skin and
 [1] Prewitt, J.M.S., Mendelsohn, M.L., 1966. THE ANALYSIS OF CELL IMAGES*. Annals of the New York Academy of Sciences 128, 1035–1053. https://doi.org/10.1111/j.1749-6632.1965.tb11715.x
 
 [2] Picture Thresholding Using an Iterative Selection Method, 1978. . IEEE Trans. Syst., Man, Cybern. 8, 630–632. https://doi.org/10.1109/TSMC.1978.4310039
+
+[3]  Arzt, M., Deschamps, J., Schmied, C., Pietzsch, T., Schmidt, D., Tomancak, P., Haase, R., Jug, F., 2022. LABKIT: Labeling and Segmentation Toolkit for Big Image Data. Front. Comput. Sci. 4, 777728. https://doi.org/10.3389/fcomp.2022.777728
