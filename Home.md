@@ -285,7 +285,7 @@ Press the ``r``-button on the toolset to re-analyze the zones based on your prev
 
 # Methods
 
-The 3 skin layers stratum corneum, epidermis and dermis are segmented on the brightfield image. To segment the 3 skin layers, the whole skin is segmented based on the fact that the background area is smoother than the skin on the brightfield image. The epidermis is segmented based on the higher density of the nuclei in this layer in the DAPI-channel. The stratum Corneum and the dermis are segmented as the 2 largest zones of the skin that are not the epidermis and the dermis is assumed to be higher in the image than the stratum corneum. Holes in the tissue are segmented on their own and removed from the segmentation of the corneum and epidermis segmentations. The mean background intensity is subtracted from the signal channel. For each skin layer the mean intensity in the signal channel is then measured per penetration depth. The penetration depth into a layer is determined by fitting a function to the mean intensity per depth measurements and finding the depth value for which the function yields a value below a threshold value. Finally the mean intensity and its standard deviation are measured for each skin layer.
+The 3 skin layers stratum corneum, epidermis and dermis are segmented using the brightfield and the DAPI image. To segment the 3 skin layers, the whole skin is segmented based on the fact that the background area is smoother than the skin on the brightfield image. The epidermis is segmented based on the higher density of the nuclei in this layer in the DAPI-channel. The stratum Corneum and the dermis are segmented as the 2 largest zones of the skin that are not the epidermis and the dermis is assumed to be higher in the image than the stratum corneum. Holes in the tissue are segmented on their own and removed from the segmentation of the corneum and epidermis segmentations. The mean background intensity is subtracted from the signal channel. For each skin layer the mean intensity in the signal channel is then measured per penetration depth. The penetration depth into a layer is determined by fitting a function to the mean intensity per depth measurements and finding the depth value for which the function yields a value below a threshold value. Finally the mean intensity and its standard deviation are measured for each skin layer.
 
 ## Preprocessing
 
@@ -326,6 +326,14 @@ The trained classifier is applied to z-score normalized maximum intensity projec
 
 
 ## Background Subtraction
+
+The mask of the whole skin is inverted and eroded. The mean intensity in the resulting area is measured and subtracted from the signal-channel.
+
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/6f03cacd-c61d-4b15-8eb3-b2c0f7353a31" />
+<img width="522" height="304" alt="image" src="https://github.com/user-attachments/assets/1a259550-9c0f-4fb1-91ae-0a8dc98c2856" />
+
+
+
 ## Measuring the Signal per Depth
 ## Measuring the Signal per skin layer
 
