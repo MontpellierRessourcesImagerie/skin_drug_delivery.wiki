@@ -322,6 +322,7 @@ To segment the holes a labkit [3] classifier has been trained. 10% of the datase
 
 The trained classifier is applied to z-score normalized maximum intensity projections of the original images. A mask of the tissue region is created from the resulting labels and the holes are removed from the epidermis and stratum corneum masks using an AND-operation between each of these masks and the tissue region mask.
 
+<img width="768" height="256" alt="image" src="https://github.com/user-attachments/assets/93cfbfb8-dc2c-43fa-b9e3-196a21c5fd10" />
 
 
 ## Background Subtraction
