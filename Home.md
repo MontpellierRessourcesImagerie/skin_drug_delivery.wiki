@@ -332,9 +332,15 @@ The mask of the whole skin is inverted and eroded. The mean intensity in the res
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/6f03cacd-c61d-4b15-8eb3-b2c0f7353a31" />
 <img width="522" height="304" alt="image" src="https://github.com/user-attachments/assets/1a259550-9c0f-4fb1-91ae-0a8dc98c2856" />
 
-
-
 ## Measuring the Signal per Depth
+
+For each skin layer an image representing the distance from the lower border is calculated.
+To do this:
+ - The euclidean distance transform (EDT) is calculated on the skin mask. Values outside of the stratum corneum area are set to zero in the EDT. 
+ -  The stratum corneum mask is subtracted from the skin mask and the EDT is calculated on the result. Values outside of the epidermis are set to zero in the EDT.
+ - The stratum corneum mask and the epidermis mask are subtracted from the skin mask and the EDT is calculated on the result. Values outside of the dermis are set to zero in the EDT.
+  
+
 ## Measuring the Signal per skin layer
 
 # Literature
