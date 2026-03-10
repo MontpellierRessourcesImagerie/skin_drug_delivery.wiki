@@ -336,7 +336,7 @@ The mask of the whole skin is inverted and eroded. The mean intensity in the res
 
 For each skin layer an image representing the distance from the lower border is calculated.
 To do this:
- - The euclidean distance transform (EDT) is calculated on the skin mask. Values outside of the stratum corneum area are set to zero in the EDT. 
+ - The euclidean distance transform (EDT) [4] is calculated on the skin mask. Values outside of the stratum corneum area are set to zero in the EDT. 
  -  The stratum corneum mask is subtracted from the skin mask and the EDT is calculated on the result. Values outside of the epidermis are set to zero in the EDT.
  - The stratum corneum mask and the epidermis mask are subtracted from the skin mask and the EDT is calculated on the result. Values outside of the dermis are set to zero in the EDT.
   
@@ -350,3 +350,5 @@ To do this:
 [2] Picture Thresholding Using an Iterative Selection Method, 1978. . IEEE Trans. Syst., Man, Cybern. 8, 630–632. https://doi.org/10.1109/TSMC.1978.4310039
 
 [3]  Arzt, M., Deschamps, J., Schmied, C., Pietzsch, T., Schmidt, D., Tomancak, P., Haase, R., Jug, F., 2022. LABKIT: Labeling and Segmentation Toolkit for Big Image Data. Front. Comput. Sci. 4, 777728. https://doi.org/10.3389/fcomp.2022.777728
+
+[4] Felzenszwalb, P.F., Huttenlocher, D.P., 2012. Distance Transforms of Sampled Functions. Theory of Comput. 8, 415–428. https://doi.org/10.4086/toc.2012.v008a019
