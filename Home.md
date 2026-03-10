@@ -336,12 +336,17 @@ The mask of the whole skin is inverted and eroded. The mean intensity in the res
 
 For each skin layer an image representing the distance from the lower border is calculated.
 To do this:
- - The euclidean distance transform (EDT) [4] is calculated on the skin mask. Values outside of the stratum corneum area are set to zero in the EDT. 
- -  The stratum corneum mask is subtracted from the skin mask and the EDT is calculated on the result. Values outside of the epidermis are set to zero in the EDT.
+ - The euclidean distance transform (EDT) [4] is calculated on the skin mask. Values outside of the stratum corneum area, including the holes are set to zero in the EDT. 
+ -  The stratum corneum mask is subtracted from the skin mask and the EDT is calculated on the result. Values outside of the epidermis, including the holes, are set to zero in the EDT.
  - The stratum corneum mask and the epidermis mask are subtracted from the skin mask and the EDT is calculated on the result. Values outside of the dermis are set to zero in the EDT.
-  
+
+For each skin layer the plot of the mean intensity per depth is calculated by measuring the mean intensity on the signal channel in the area with the distance values between t and t+1 for t from 1 to the maximal width of the layer.
+
+<img width="1029" height="341" alt="image" src="https://github.com/user-attachments/assets/ea6bcdb0-8607-47d0-9714-f04c88138130" />
 
 ## Measuring the Signal per skin layer
+
+The intensity measurements are made with Morpholibj [5] for each layer, using the layers's mask to define the region and the signal channel to measure the intensities. In addition a penetration depth is calculated for each layer. 
 
 # Literature
 
@@ -352,3 +357,5 @@ To do this:
 [3]  Arzt, M., Deschamps, J., Schmied, C., Pietzsch, T., Schmidt, D., Tomancak, P., Haase, R., Jug, F., 2022. LABKIT: Labeling and Segmentation Toolkit for Big Image Data. Front. Comput. Sci. 4, 777728. https://doi.org/10.3389/fcomp.2022.777728
 
 [4] Felzenszwalb, P.F., Huttenlocher, D.P., 2012. Distance Transforms of Sampled Functions. Theory of Comput. 8, 415–428. https://doi.org/10.4086/toc.2012.v008a019
+
+[5] Legland, D., Arganda-Carreras, I., Andrey, P., 2016. MorphoLibJ: integrated library and plugins for mathematical morphology with ImageJ. Bioinformatics 32, 3532–3534. https://doi.org/10.1093/bioinformatics/btw413
