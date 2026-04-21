@@ -3,8 +3,6 @@ The tools allow to measure the penetration depth of a fluorescently stained mole
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/2277097a-3270-4a82-b281-a1696971b646" />
 <img height="256" alt="image" src="https://github.com/user-attachments/assets/357e79bd-934e-4ed0-9727-3bf7e0db9f3a" />
 
-
-
 # Getting Started
 
 You must have [morpholibj](https://imagej.net/plugins/morpholibj#installation) installed.
@@ -32,6 +30,12 @@ Press ok and after the installation finished, restart FIJI.
  - the `r`-button re-measures and corrects the measurement tables after a manual correction
  - the downwards arrow menu button allows to download a small dataset and to open the images from the dataset
  - a right click on a button opens the options-dialog of the tool, if the tool has options
+
+# How to cite the tool
+
+Please use the Research Resource Identifier: Skin Drug Delivery, RRID:SCR_028308
+
+or the DOI: [10.5281/zenodo.19661271](https://doi.org/10.5281/zenodo.19661271)
 
 # Usage
 
